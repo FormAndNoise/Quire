@@ -51,7 +51,7 @@ Quire is a lightweight desktop utility for physical bookbinders preparing Coptic
 ### Dependencies
 
 - Python 3.10+ with standard-library `tkinter`
-- `PyMuPDF>=1.22.0` (`fitz`)
+- `PyMuPDF>=1.22.0` (`fitz`) — *third-party dependency licensed separately under AGPL-3.0 or a commercial license; see [License & Third-Party Dependencies](#license--third-party-dependencies)*
 - `watchdog>=3.0.0`
 
 ### Installation & Launch
@@ -94,6 +94,7 @@ When printed double-sided (flip on short edge), stacked Sheet 1 → 2 → 3, and
 
 I directed the product design, imposition rules, interface workflow, and physical print verification for this project. AI systems generated the source code; I do not hand-write the implementation. I test each build against real workflows, log failures, and direct remediation—often using independent cross-model reviews as an extra check, not a guarantee.
 
-## License
+## License & Third-Party Dependencies
 
-[MIT License](LICENSE) — Copyright (c) 2026 Aarik Wells (Form & Noise).
+- **Quire source code**: [MIT License](LICENSE) — Copyright (c) 2026 Aarik Wells (Form & Noise).
+- **PyMuPDF dependency (`fitz`)**: Quire imports [PyMuPDF](https://pymupdf.io/licensing), which is dual-licensed by Artifex under **AGPL-3.0** or a commercial license. This repository distributes Python source only (users install `PyMuPDF` separately via `pip install -r requirements.txt`). If you package or redistribute bundled standalone executables containing PyMuPDF, you must comply with AGPL-3.0 or obtain a commercial license from Artifex.
