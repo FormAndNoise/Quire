@@ -3,7 +3,7 @@
 ## 1. Product Summary & Identity
 - **Product Name**: Quire (formerly coptic_print)
 - **Repository**: `quire` (Binary: `quire`)
-- **Model**: Loose Endorsed Family (Form & Noise Atelier)
+- **Model**: Loose Endorsed Family (Form & Noise)
 - **One-Sentence Invariant Job Line**:
   > *"Imposes multi-page PDFs into duplexed, sequence-ordered signatures for physical bookbinding."*
 
