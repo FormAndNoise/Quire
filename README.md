@@ -35,9 +35,8 @@ Quire is a lightweight desktop utility for physical bookbinders preparing Coptic
 
 ## How It Was Tested
 
-- **Physical bookbinding & print runs**: Tested on Windows with multi-page PDFs printed double-sided and folded into 3-sheet Coptic signatures to verify page reading order and orientation.
-- **Imposition verification**: Page-mapping logic in `PDFProcessor.process()` (`app.py`) verified against 2-up signature ordering formulas (see sample mapping below).
-- **Automated test note**: This repository does not currently include an automated `unittest`/`pytest` suite; verification has been manual end-to-end PDF inspection and physical folding.
+- **Automated imposition test matrix (CI verified)**: GitHub Actions ([CI workflow](https://github.com/FormAndNoise/Quire/actions)) runs [`tests/test_imposition.py`](tests/test_imposition.py) via `pytest`, generating numbered PDFs with PyMuPDF and asserting exact left/right half-page positions and `2W × H` sheet geometry across 7 cases: 4-page single sheets, 12-page 3-sheet signatures, trailing blank padding, multi-signature documents (24 pages), blackout sheets, manual duplex Front/Back splitting, and empty/invalid PDF handling.
+- **Physical bookbinding & print runs**: Manually verified on Windows with multi-page PDFs printed double-sided and folded into 3-sheet Coptic signatures to confirm physical page reading order and orientation.
 
 ---
 
